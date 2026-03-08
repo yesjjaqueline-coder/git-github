@@ -1,3 +1,4 @@
 ls -lista arquivos 
 pwd - mostra diretório de trabalho
 cat
+git log-> mostra todos oi historico de commit
