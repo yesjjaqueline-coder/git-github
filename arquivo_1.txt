@@ -1,0 +1,3 @@
+ls -lista arquivos 
+pwd - mostra diretório de trabalho
+cat
